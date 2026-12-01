@@ -32,9 +32,9 @@ import time
 
 INCIDENT_FILE = "incidents/incidents.json"
 
-EMAIL_SENDER = "devik.cs@gmail.com"
-EMAIL_PASSWORD = "dzdjiivfxaicvluq"
-EMAIL_RECEIVER = "devipriyakarunagaran@gmail.com"
+EMAIL_SENDER = "sid.jorvekar.de@gmail.com"
+EMAIL_PASSWORD = "uitw perb poua qhty"
+EMAIL_RECEIVER = "sid.jorvekar@gmail.com"
 
 OLLAMA_MODEL = "phi3:mini"
 # ==========================================

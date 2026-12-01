@@ -3,10 +3,10 @@ from email.mime.text import MIMEText
 
 def send_email(message):
 
-    sender = "devik.cs@gmail.com"
+    sender = "sid.jorvekar.de@gmail.com"
     password = "uitw perb poua qhty"
 
-    receiver = "devipriyakarunagaran@gmail.com"
+    receiver = "sid.jorvekar@gmail.com"
 
     msg = MIMEText(message)
 
